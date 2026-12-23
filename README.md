@@ -1,15 +1,15 @@
 # Magenta Studio
 
-A responsive browser based media post workspace with a Python launcher for macOS, Linux, and Windows. Start it with python3 launch.py. On Windows, use py launch.py if python3 is not available. No dependencies are needed.
+Responsive, dark media-post workspace with a Python launcher for macOS, Linux, and Windows. Run `python3 launch.py` (or `py launch.py` on Windows). No launcher dependencies are needed.
 
-The local server binds only to 127.0.0.1 and chooses an available port. Keep the terminal open while using the app.
+The public interface is available at https://nvberegovykh.github.io/Magenta/. It offers a local guest mode; project, resource, rules, and manual activity notes stay in the browser profile on that device. The Studio covers scenario and references, social previews, an editing brief, and post instructions. Dashboard & CRM keeps per-project channel/page/group/Discord resource profiles, moderation rules, reusable prompts, SEO notes, and manually entered activity. English, Russian, and French UI languages are available.
 
-The static interface can also be published on GitHub Pages. See .github/workflows/pages.yml. Project text and destination selections are stored in browser local storage. Connector key fields are session only. Guest mode requires no account.
+## @Magenta in ChatGPT
 
-## Current limits
+See [`magenta-mcp/README.md`](magenta-mcp/README.md) for the personal MCP server setup. ChatGPT can prepare localized post packages and platform-specific instructions; optional Higgsfield video requests use server-side credentials and require explicit cost confirmation.
 
-This is a usable UI prototype, not a connected publishing backend. AI generation, rendered video, and platform posting are not wired up. Provider keys alone do not enable requests; a secure server side relay and each platform's supported OAuth/API integration are required. Never commit API secrets to this repository or GitHub Pages. Public Pages sites cannot safely hold private tokens or manage private social accounts.
+## Current integration status
 
-## GitHub Pages
+This is a connected UI prototype, not a complete social publishing backend. Resource activity is entered manually; moderation/SEO prompts are saved/copied but no bot runs on a platform. OAuth account linking, live analytics, scheduled publishing, and social posting adapters are not yet implemented. The website never accepts provider API keys. Set private provider credentials only in the local MCP server `.env` or a host secret manager. Do not commit secrets.
 
-Push this directory as a repository root and enable GitHub Actions as the Pages source in repository Settings → Pages. The workflow publishes the static UI on pushes to main. For public access, use a dedicated public interface repository; keep private credentials and account management in a separately secured backend. A guest session remains available on the public interface.
+GitHub Pages publishes from `main` at the repository root. GitHub Actions is not required. The app has no user login; guest data is local to the browser and does not sync across devices.
