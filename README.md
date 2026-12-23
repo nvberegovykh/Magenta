@@ -6,7 +6,7 @@ The public interface is available at https://nvberegovykh.github.io/Magenta/. It
 
 ## @Magenta in ChatGPT
 
-See [`magenta-mcp/README.md`](magenta-mcp/README.md) for the personal MCP server setup. ChatGPT can prepare localized post packages and platform-specific instructions; optional Higgsfield video requests use server-side credentials and require explicit cost confirmation.
+The personal MCP server and setup guide live in the [private Magenta-MCP repository](https://github.com/nvberegovykh/Magenta-MCP). ChatGPT can prepare localized post packages and platform-specific instructions; optional Higgsfield video requests use server-side credentials and require explicit cost confirmation.
 
 ## Current integration status
 
